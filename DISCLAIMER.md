@@ -50,6 +50,10 @@ By using this software, you acknowledge that:
 4. **Use sample files** - Test the migration process with provided sample data first
 5. **Read documentation** - Follow all setup and usage instructions carefully
 
+## 📄 License
+
+This software is licensed under the Apache License 2.0. See the [LICENSE](./LICENSE) file for full license terms, including additional warranty disclaimers and liability limitations.
+
 ---
 
-**By proceeding to use this software, you acknowledge that you have read, understood, and agree to this disclaimer.**
+**By proceeding to use this software, you acknowledge that you have read, understood, and agree to this disclaimer and the Apache License 2.0 terms.**
