@@ -1,0 +1,40 @@
+{
+  "name": "evernote-to-onenote",
+  "version": "0.1.0",
+  "description": "Migrate your Evernote notes to Microsoft OneNote using ENEX file exports. No Evernote API credentials required! ⚠️ Use at your own risk - backup data before migration.",
+  "main": "src/index.ts",
+  "keywords": ["evernote", "onenote", "migration", "enex", "microsoft", "notes"],
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "migrate:master": "ts-node src/migrateEnexMaster.ts",
+    "migrate:personal": "ts-node src/migrateEnexPersonal.ts", 
+    "migrate:enex": "ts-node src/migrateEnex.ts",
+    "start": "ts-node src/index.ts",
+    "test:enex": "ts-node src/testEnex.ts",
+    "revoke": "ts-node src/revokeToken.ts",
+    "revoke:onenote": "rm -f .onenote-token.json && echo '✅ OneNote business token cleared'",
+    "revoke:personal": "rm -f .onenote-personal-token.json && echo '✅ Personal OneNote token cleared'"
+  },
+  "dependencies": {
+    "evernote": "^1.25.1",
+    "@microsoft/microsoft-graph-client": "^3.0.0",
+    "axios": "^0.21.1",
+    "dotenv": "^8.2.0",
+    "@azure/identity": "^4.3.0",
+    "express": "^4.18.2",
+    "oauth": "^0.9.15",
+    "open": "^8.4.0",
+    "fs-extra": "^11.1.0",
+    "xmldom": "^0.6.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.4.5",
+    "@types/oauth": "^0.9.1",
+    "@types/xmldom": "^0.1.31",
+    "ts-node": "^10.0.0",
+    "typescript": "^4.0.0"
+  }
+}
